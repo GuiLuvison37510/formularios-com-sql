@@ -1,0 +1,168 @@
+/* Documento HTML  e Body*/
+html {
+    background-color: #D9D9D9;
+}
+
+body {
+    margin: 0;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    display: flex;
+    font-family: 'Segoe UI';
+    font-size: 22px;
+    height: 100px;
+    justify-content: center;
+    margin: 10px;
+}
+
+/* Seções de Formulários */
+.secoes {
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    margin: 25px auto;
+    min-width: 500px;
+    padding: 30px;
+    width: fit-content;
+}
+
+.secoes h2 {
+    font-family: 'Segoe UI';
+    font-size: 22px;
+    text-align: center;
+}
+
+/* Campos de inserção de dados */
+.campos {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial;
+    font-size: 15px
+}
+
+.campos label {
+    margin-top: 12px;
+    margin-bottom: 4px;
+}
+
+.campos input {
+    border-color: #CCC;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 1px;
+    box-sizing: border-box;
+    padding: 6px 10px;
+    width: 100%;
+}
+
+.secoes p {
+    color: #FF0000;
+    font-family: Arial;
+    font-size: 12px;
+    font-style: italic;
+    text-align: center;
+}
+
+button[type="submit"] {
+    background-color: #0051FF;
+    border-radius: 5px;
+    border-style: none;
+    color: #FFFFFF;
+    cursor: pointer;
+    display: block;
+    font-family: 'Segoe UI';
+    font-size: 19px;
+    font-weight: bold;
+    margin: 20px auto 10px auto;
+    padding: 8px 24px;
+}
+
+/* Divisor */
+.secoes hr {
+    color: #BFBFBF;
+    margin: 16px 0;
+    width: 100%;
+}
+
+/* Tabela de Dados */
+.secoes table {
+    border-color: #000000;
+    border-radius: 5px;
+    border-spacing: 0;
+    border-style: solid;
+    border-width: 2px;
+    font-family: Arial;
+    font-size: 15px;
+    overflow: hidden;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.secoes table th {
+    border-color: #000000;
+    border-style: solid;
+    border-width: 1px;
+    padding: 8px 14px;
+    text-align: center;
+}
+
+.secoes table td {
+    border-color: #000000;
+    border-style: solid;
+    border-width: 1px;
+    padding: 8px 14px;
+    text-align: left;
+}
+
+.secoes table th:first-child,
+.secoes table td:first-child {
+    border-left: none;
+}
+
+.secoes table th:last-child,
+.secoes table td:last-child {
+    border-right: none;
+}
+
+.secoes table tr:first-child th {
+    border-top: none;
+}
+
+.secoes table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Rodapé */
+.rodape {
+    align-items: center;
+    background-color: #000000;
+    color: #FFFFFF;
+    display: flex;
+    font-family: Arial;
+    font-size: 15px;
+    font-style: italic;
+    justify-content: space-around;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.circulo {
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 100px;
+    display: flex;
+    height: 40px;
+    justify-content: center;
+    width: 40px;
+}
+
+.circulo img {
+    max-height: 45px;
+    max-width: 45px;
+    object-fit: contain;
+}
